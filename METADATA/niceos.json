@@ -1,0 +1,104 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:leohemsted:smartypants.py:*:*:*:*:*:*:*:*",
+      "reason": "github leohemsted/smartypants.py"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-smartypants:python3-smartypants:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-pip",
+      "python3-wheel"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/smartypants@2.0.1",
+    "purl_rpm": "pkg:rpm/python3-smartypants@2.0.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "smartypants",
+      "version": "2.0.1"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "0423901a67ab9863dc820869fac3efe0a2235fe8e6af1a0e045dc75d03d718ec",
+  "metadata_format": 2,
+  "package_dir": "python3-smartypants",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-smartypants.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "smartypants-2.0.1.tar.gz",
+        "gost12": "7d8a34899bf4feb2e8dc4af1c21388a1c94f9bfc3f26206f76b1f93499a69212",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "smartypants-2.0.1.tar.gz",
+        "remote_url": "https://github.com/leohemsted/smartypants.py/archive/v2.0.1/smartypants-2.0.1.tar.gz",
+        "sha256": "b98191911ff3b4144ef8ad53e776a2d0ad24bd508a905c6ce523597c40022773",
+        "size": 24152,
+        "token": "https://github.com/leohemsted/smartypants.py/archive/v2.0.1/smartypants-2.0.1.tar.gz",
+        "wanted": "smartypants-2.0.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.0.1-1",
+    "gost12": "1bc18b5e3677d6a2d052892c447c3196351de3f92b42d09538cc9663bccd58dd",
+    "license": "BSD-3-Clause",
+    "name_tag": "python3-smartypants",
+    "preprocessed_sha256": "7963c94ce21a59645eac6382966edd3cc530b8dfd4f27cb37013997acf7fe3ca",
+    "release": "1",
+    "sha256": "3def637af37cf2f26a0012b2c82e317bf3615ae9d18336bee830acb6a1585cb8",
+    "summary": "Converts plain ASCII punctuation characters into \"smart\" typographic punctuation HTML entities",
+    "url": "https://github.com/leohemsted/smartypants.py",
+    "version": "2.0.1"
+  },
+  "upstream_hints": {
+    "github": [
+      "leohemsted/smartypants.py"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

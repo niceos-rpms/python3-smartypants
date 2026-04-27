@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "python3-smartypants",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2.0.1-1",
+        "old": "2.0.1-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "python3-smartypants",
+        "old": "python3-smartypants"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2.0.1",
+        "old": "2.0.1"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "smartypants-2.0.1.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "3def637af37cf2f26a0012b2c82e317bf3615ae9d18336bee830acb6a1585cb8",
+      "exists_in_core": true,
+      "new_sha256": "3def637af37cf2f26a0012b2c82e317bf3615ae9d18336bee830acb6a1585cb8",
+      "old_lock_sha256": "3def637af37cf2f26a0012b2c82e317bf3615ae9d18336bee830acb6a1585cb8"
+    },
+    "spec_file": "python3-smartypants.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "python3-smartypants",
+  "run_id": "20260427T175349Z"
+}
