@@ -23,7 +23,7 @@
     "dir": "python3-smartypants",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "2.0.1-1",
+    "evr": "2.0.2-1",
     "name": "python3-smartypants",
     "release": "1",
     "version": "2.0.1"
