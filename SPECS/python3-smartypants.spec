@@ -49,9 +49,13 @@ fi
 
 %changelog
 * Sat May 09 2026 NiceOS Team <support@niceos.ru> - 2.0.2-1
+<<<<<<< Updated upstream
 - EN: Tue May 09 2026 NiceOS Team <niceos@ncsgp.ru> - 2.0.2-1
 - Update to 2.0.2: fix double closing quotes after HTML blocks, refresh regex/tests for Python 3.12+, and move documentation to ReadTheDocs.
 - RU: Tue May 09 2026 NiceOS Team <niceos@ncsgp.ru> - 2.0.2-1
+=======
+- Update to 2.0.2: fix double closing quotes after HTML blocks, refresh regex/tests for Python 3.12+, and move documentation to ReadTheDocs.
+>>>>>>> Stashed changes
 - Обновление до 2.0.2: исправлена обработка двойных закрывающих кавычек после HTML-блоков, обновлены регулярные выражения и тесты для Python 3.12+, документация перенесена на ReadTheDocs.
 
 
