@@ -1,5 +1,5 @@
 Name:           python3-smartypants
-Version:        2.0.1
+Version:        2.0.2
 Release:        1%{?dist}
 Summary:        Converts plain ASCII punctuation characters into "smart" typographic punctuation HTML entities
 Summary(ru):    Преобразование обычной пунктуации ASCII в «умную» типографскую пунктуацию (HTML-сущности)
@@ -48,5 +48,12 @@ fi
 %{python3_sitelib}/*
 
 %changelog
+* Sat May 09 2026 NiceOS Team <support@niceos.ru> - 2.0.2-1
+- EN: * Tue May 09 2026 NiceOS Team <niceos@ncsgp.ru> - 2.0.2-1
+- Update to 2.0.2: fix double closing quotes after HTML blocks, refresh regex/tests for Python 3.12+, and move documentation to ReadTheDocs.
+- RU: * Tue May 09 2026 NiceOS Team <niceos@ncsgp.ru> - 2.0.2-1
+- Обновление до 2.0.2: исправлена обработка двойных закрывающих кавычек после HTML-блоков, обновлены регулярные выражения и тесты для Python 3.12+, документация перенесена на ReadTheDocs.
+
+
 * Fri Jan 09 2026 NiceOS Team <niceos@ncsgp.ru> - 2.0.1-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
