@@ -1,5 +1,11 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:smartypants-2.0.2.tar.gz",
+    "sources_sha256_written",
+    "sources_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "python3-smartypants",
     "package_fields": {
@@ -10,8 +16,8 @@
       },
       "evr": {
         "changed": false,
-        "new": "2.0.1-1",
-        "old": "2.0.1-1"
+        "new": "2.0.2-1",
+        "old": "2.0.2-1"
       },
       "name": {
         "changed": false,
@@ -24,28 +30,30 @@
         "old": "1"
       },
       "version": {
-        "changed": false,
-        "new": "2.0.1",
+        "changed": true,
+        "new": "2.0.2",
         "old": "2.0.1"
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "smartypants-2.0.2.tar.gz"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 1,
       "old_total": 1,
-      "removed": [],
-      "unchanged": [
+      "removed": [
         "smartypants-2.0.1.tar.gz"
-      ]
+      ],
+      "unchanged": []
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "3def637af37cf2f26a0012b2c82e317bf3615ae9d18336bee830acb6a1585cb8",
+      "changed_vs_lock": true,
+      "dst_sha256": "a35de9d7ddff511710693b7d0eb71c3f180e32c319389f2bcf9ca226ad4307d1",
       "exists_in_core": true,
-      "new_sha256": "3def637af37cf2f26a0012b2c82e317bf3615ae9d18336bee830acb6a1585cb8",
+      "new_sha256": "a35de9d7ddff511710693b7d0eb71c3f180e32c319389f2bcf9ca226ad4307d1",
       "old_lock_sha256": "3def637af37cf2f26a0012b2c82e317bf3615ae9d18336bee830acb6a1585cb8"
     },
     "spec_file": "python3-smartypants.spec",
@@ -59,5 +67,5 @@
   },
   "mode": "update",
   "package": "python3-smartypants",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260509T145400Z"
 }

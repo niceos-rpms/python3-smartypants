@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "2.0.1-1"
+          "value": "2.0.2-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "3def637af37cf2f26a0012b2c82e317bf3615ae9d18336bee830acb6a1585cb8"
+          "value": "a35de9d7ddff511710693b7d0eb71c3f180e32c319389f2bcf9ca226ad4307d1"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "0423901a67ab9863dc820869fac3efe0a2235fe8e6af1a0e045dc75d03d718ec"
+          "value": "914bacba5f24963b512dd11ee745995957e3c72ac8f85c390a505ce109d27d8a"
         }
       ],
-      "purl": "pkg:rpm/python3-smartypants@2.0.1-1",
+      "purl": "pkg:rpm/python3-smartypants@2.0.2-1",
       "type": "library",
-      "version": "2.0.1-1"
+      "version": "2.0.2-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "b98191911ff3b4144ef8ad53e776a2d0ad24bd508a905c6ce523597c40022773"
+          "content": "560ae7485a27c288f5bd63131f5c3c7b8f0745f50e7c3f85f0bbc65d87799d19"
         }
       ],
-      "name": "smartypants-2.0.1.tar.gz",
+      "name": "smartypants-2.0.2.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/leohemsted/smartypants.py/archive/v2.0.1/smartypants-2.0.1.tar.gz"
+          "value": "https://github.com/leohemsted/smartypants.py/archive/v2.0.2/smartypants-2.0.2.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "smartypants-2.0.1.tar.gz"
+          "value": "smartypants-2.0.2.tar.gz"
         }
       ],
       "type": "file"
@@ -78,9 +78,9 @@
           "value": "python3-smartypants"
         }
       ],
-      "purl": "pkg:pypi/smartypants@2.0.1",
+      "purl": "pkg:pypi/smartypants@2.0.2",
       "type": "library",
-      "version": "2.0.1"
+      "version": "2.0.2"
     }
   ],
   "metadata": {
@@ -106,20 +106,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "2.0.1-1"
+          "value": "2.0.2-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "3def637af37cf2f26a0012b2c82e317bf3615ae9d18336bee830acb6a1585cb8"
+          "value": "a35de9d7ddff511710693b7d0eb71c3f180e32c319389f2bcf9ca226ad4307d1"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "0423901a67ab9863dc820869fac3efe0a2235fe8e6af1a0e045dc75d03d718ec"
+          "value": "914bacba5f24963b512dd11ee745995957e3c72ac8f85c390a505ce109d27d8a"
         }
       ],
-      "purl": "pkg:rpm/python3-smartypants@2.0.1-1",
+      "purl": "pkg:rpm/python3-smartypants@2.0.2-1",
       "type": "library",
-      "version": "2.0.1-1"
+      "version": "2.0.2-1"
     },
     "tools": [
       {
